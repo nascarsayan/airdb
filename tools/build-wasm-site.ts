@@ -19,8 +19,8 @@ if (!existsSync(join(OUT_DIR, "demo.sql"))) {
 // Copy UI assets into dist-wasm (preserving pkg/ and demo.sql)
 cpSync("assets/nocodb-ui", OUT_DIR, { recursive: true, force: true });
 
-// Remove any stale sw/workbox files if present
-for (const stale of ["sw.js", "registerSW.js"]) {
+// Remove any stale sw/workbox files and wasm-pack's pkg/.gitignore
+for (const stale of ["sw.js", "registerSW.js", "pkg/.gitignore"]) {
   const p = join(OUT_DIR, stale);
   if (existsSync(p)) rmSync(p);
 }
