@@ -1,0 +1,12 @@
+{
+  "name": "airdb",
+  "version": "0.1.0",
+  "license": "LicenseRef-Sustainable-Use-1.0",
+  "files": [
+    "airdb_bg.wasm",
+    "airdb.js",
+    "airdb.d.ts"
+  ],
+  "browser": "airdb.js",
+  "types": "airdb.d.ts"
+}
