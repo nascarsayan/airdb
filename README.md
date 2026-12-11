@@ -6,6 +6,10 @@ A single-binary Rust + SQLite implementation of NocoDB — runs natively as a st
 
 **Try AirDB right in your browser (GitHub Pages):** https://nascarsayan.github.io/airdb/
 
+[![AirDB Live WASM Demo](docs/demo.gif)](https://nascarsayan.github.io/airdb/)
+
+> [Download / Watch 1280×720 HD MP4](docs/demo.mp4) — recorded directly from https://nascarsayan.github.io/airdb/ (zero backend server, running SQLite + Rust in WASM).
+
 - **Instant Guest Access:** Automatically signs in inside the browser WASM engine — no login form or password required (if you manually sign out, demo credentials are `admin@example.com` / `admin123`).
 - **Pre-loaded Dataset:** *Enterprise Operations Hub* — 11 interconnected tables (`Departments`, `Employees`, `Clients`, `Contracts`, `Projects`, `Project_Assignments`, `Tasks`, `Products`, `Invoices`, `Invoice_Line_Items`, `Support_Tickets`), 21 entity relationships (1:M, M:1, M:M, self-referential manager & task dependency graphs), 16 live Lookups & Rollups, and 207 records.
 - Everything runs locally inside your browser tab via `airdb_bg.wasm` (Rust + Axum + SQLite WASM) intercepted by a Service Worker.
