@@ -10,6 +10,7 @@ A single-binary Rust + SQLite implementation of NocoDB — runs natively as a st
 
 - **Instant Guest Access:** Signs in automatically — no login form or password required (if you manually sign out, demo credentials are `admin@example.com` / `admin123`).
 - **Pre-loaded Dataset:** *Enterprise Operations Hub* — 11 interconnected tables (`Departments`, `Employees`, `Clients`, `Contracts`, `Projects`, `Project_Assignments`, `Tasks`, `Products`, `Invoices`, `Invoice_Line_Items`, `Support_Tickets`), 21 entity relationships (1:M, M:1, M:M, self-referential manager & task dependency graphs), 16 live Lookups & Rollups, and 207 records.
+- **Sandbox Disclaimer:** This hosted demo is strictly for trying out AirDB. It runs an isolated in-memory SQLite instance via a browser Service Worker (your browser may show a standard site-data notice for the Service Worker). Nothing is uploaded to any server, and you can wipe all local browser state and unregister the Service Worker anytime using the **Clear Demo Data** button in the bottom-right corner.
 
 ## Features
 
