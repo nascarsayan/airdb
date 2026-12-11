@@ -31,6 +31,7 @@ importScripts(BASE_PATH + "/pkg/airdb.js");
 
 let readyPromise = null;
 let storedRefreshCookie = "";
+let explicitlySignedOut = false;
 
 async function ensureReady() {
   if (!readyPromise) {
@@ -103,6 +104,45 @@ self.addEventListener("fetch", (event) => {
 async function handleBackend(req, appPath, search) {
   try {
     await ensureReady();
+
+    if (appPath.endsWith("/auth/user/signout")) {
+      explicitlySignedOut = true;
+      storedRefreshCookie = "";
+    } else if (appPath.endsWith("/auth/user/signin")) {
+      explicitlySignedOut = false;
+    }
+
+    // Automatic frictionless guest/demo login on first visit (no password form needed!)
+    if (
+      req.method === "POST" &&
+      appPath.endsWith("/auth/token/refresh") &&
+      !storedRefreshCookie &&
+      !explicitlySignedOut
+    ) {
+      const signinBody = new TextEncoder().encode(
+        JSON.stringify({ email: "admin@example.com", password: "admin123" })
+      );
+      const res = await wasm_bindgen.handle_request(
+        "POST",
+        "/api/v1/auth/user/signin",
+        JSON.stringify([["content-type", "application/json"]]),
+        signinBody
+      );
+      const respHeaders = new Headers();
+      for (const [k, v] of res.headers) {
+        if (k.toLowerCase() === "set-cookie") {
+          const m = v.match(/refresh_token=([^;]+)/);
+          if (m) storedRefreshCookie = m[1] ? "refresh_token=" + m[1] : "";
+        } else {
+          respHeaders.append(k, v);
+        }
+      }
+      return new Response(res.body, {
+        status: res.status,
+        headers: respHeaders,
+      });
+    }
+
     const headers = [];
     let hasCookie = false;
     for (const [k, v] of req.headers.entries()) {
