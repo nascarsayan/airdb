@@ -1,0 +1,1 @@
+import{T_ as e,Xg as t,l_ as n}from"./DQa5PHN2.js";import{t as r}from"./BDNMzG2s.js";n();var i={name:`Index`};function a(n,r,i,a,o,s){return e(),t(`div`)}var o=r(i,[[`render`,a]]);export{o as default};

@@ -1,0 +1,1 @@
+import"./BvLRQabh.js";var e=``+new URL(`icon.Fyf0dzyP.png`,import.meta.url).href;export{e as default};

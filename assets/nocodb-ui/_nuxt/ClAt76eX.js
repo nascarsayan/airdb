@@ -1,0 +1,1 @@
+import{Jg as e,T_ as t,l_ as n,r_ as r}from"./DQa5PHN2.js";import{Pr as i}from"#entry";n();var a=r({__name:`[baseId]`,setup(n){return(n,r)=>{let a=i;return t(),e(a,{transition:!1})}}});export{a as default};

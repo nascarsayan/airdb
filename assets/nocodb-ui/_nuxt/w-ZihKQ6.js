@@ -1,0 +1,1 @@
+var e=`This script will list all invalid emails for a field you pick.`;export{e as default};

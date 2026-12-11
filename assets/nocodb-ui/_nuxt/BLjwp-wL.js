@@ -1,0 +1,1 @@
+import{fg as e}from"./DQa5PHN2.js";import{n as t}from"./CiNWxlG3.js";var n=n=>{let r=e();r.isHydrating?r.hooks.hookOnce(`app:suspense:resolve`,()=>{t(()=>n())}):t(()=>n())};export{n as t};

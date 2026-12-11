@@ -1,0 +1,1 @@
+import{Hh as e,T_ as t,Xg as n,l_ as r,r_ as i}from"./DQa5PHN2.js";import{t as a}from"./bJcmIo5q.js";r();var o={class:`h-full`},s=i({__name:`index`,setup(r){return a({middleware:[t=>e({path:`/${t.params.typeOrId}/${t.params.baseId}`,query:{...t.query,settings:`members`}},{replace:!0})]}),(e,r)=>(t(),n(`div`,o))}});export{s as default};

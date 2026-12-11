@@ -1,0 +1,1 @@
+import{Jg as e,M_ as t,Q_ as n,T_ as r,hv as i,l_ as a,r_ as o}from"./DQa5PHN2.js";import{n as s}from"./Di-Lmty8.js";n(),a();var c=Object.assign(o({__name:`Icon`,props:{icon:{}},setup(n){let a=n;return(n,o)=>(r(),e(t((`iconMap`in n?n.iconMap:i(s))[a.icon])))}}),{__name:`GeneralIcon`});export{c as t};

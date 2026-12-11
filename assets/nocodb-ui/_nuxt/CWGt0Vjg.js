@@ -1,0 +1,1 @@
+import{Hh as e,T_ as t,Xg as n,l_ as r,r_ as i}from"./DQa5PHN2.js";import{d as a}from"./sAPSE_de.js";import{t as o}from"./bJcmIo5q.js";r();var s={class:`h-full`},c=i({__name:`sso`,setup(r){return o({middleware:[t=>e({path:a(t.params.typeOrId,`sso`),query:t.query},{replace:!0})]}),(e,r)=>(t(),n(`div`,s))}});export{c as default};

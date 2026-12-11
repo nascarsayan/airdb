@@ -1,0 +1,1 @@
+import"./BvLRQabh.js";var e=``+new URL(`sidebar-item.DD0Lbwhf.png`,import.meta.url).href;export{e as default};

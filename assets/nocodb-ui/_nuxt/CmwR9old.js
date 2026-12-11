@@ -1,0 +1,1 @@
+import{Jg as e,K_ as t,T_ as n,k_ as r,l_ as i}from"./DQa5PHN2.js";import{t as a}from"./BDNMzG2s.js";import{Nr as o}from"#entry";var s={name:`EmptyLayout`};i();function c(i,a,s,c,l,u){let d=o;return n(),e(d,{class:`nc-h-screen`},{default:t(()=>[r(i.$slots,`default`)]),_:3})}var l=a(s,[[`render`,c]]);export{l as default};

@@ -1,0 +1,9 @@
+/target
+/dist-wasm
+/artifacts
+*.db
+*.db-shm
+*.db-wal
+node_modules
+secret.env
+.DS_Store

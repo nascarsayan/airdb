@@ -1,0 +1,1 @@
+import{r as e}from"./BCiCTKAo.js";import{$v as t,Dv as n,T_ as r,Xg as i,l_ as a}from"./DQa5PHN2.js";import{t as o}from"./BDNMzG2s.js";var s=e({default:()=>d});n(),a();var c={},l={class:`nc-cell-field nc-null uppercase`};function u(e,n){return r(),i(`span`,l,t(e.$t(`general.null`)),1)}var d=Object.assign(o(c,[[`render`,u]]),{__name:`CellNull`});export{s as n,d as t};

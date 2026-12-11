@@ -1,0 +1,1 @@
+import{T_ as e,Xg as t,k_ as n,l_ as r}from"./DQa5PHN2.js";import{t as i}from"./BDNMzG2s.js";r();var a={},o={class:`nc-ant-dropdown-menu-item-label`};function s(r,i){return e(),t(`div`,o,[n(r.$slots,`default`,{},void 0,!0)])}var c=Object.assign(i(a,[[`render`,s],[`__scopeId`,`data-v-b1f42ad9`]]),{__name:`NcMenuItemLabel`});export{c as t};

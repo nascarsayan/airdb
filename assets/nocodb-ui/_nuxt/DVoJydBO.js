@@ -1,0 +1,1 @@
+import{Hh as e,Jg as t,T_ as n,l_ as r,r_ as i}from"./DQa5PHN2.js";import{t as a}from"./B_Rd9vd1.js";r();var o=i({__name:`index`,setup(r){return e(`/playground/components/advance-color-picker`,{replace:!0}),(e,r)=>{let i=a;return n(),t(i)}}});export{o as default};

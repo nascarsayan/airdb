@@ -1,0 +1,1 @@
+import{E_ as e,l_ as t,u_ as n}from"./DQa5PHN2.js";import{k as r}from"./C7IwfICA.js";t();function i(t,i=`InjectionState`){let a=Symbol(i),o;return r(()=>{o=void 0}),[(...n)=>{let i=t(...n);return e(a,i),o=i,r(()=>{o=void 0}),i},()=>{let e=n(a,void 0);return e===void 0&&(e=o),e}]}export{i as t};

@@ -1,0 +1,1 @@
+var e=(e,t)=>{try{let n=(typeof e?.details==`string`?JSON.parse(e.details):e?.details)?.agent?.id;if(typeof n!=`string`||!n)return;for(let e of t?.values()??[]){let t=e.find(e=>e.id===n)?.title;if(t)return{title:t}}return{}}catch{return}};export{e as t};

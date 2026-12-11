@@ -1,0 +1,1 @@
+import{Q_ as e,ov as t}from"./DQa5PHN2.js";import{i as n}from"./C7IwfICA.js";import{t as r}from"./DXMAzAxK.js";e();var[i,a]=r(()=>t([]));function o(){let e=a();e||=i();let r=n(),o=t(-1);return{states:e,open:t=>{e.value.push({isOpen:!0,...t}),o.value=e.value.length-1},close:t=>{e.value.splice(t||o.value,1),o.value!==t&&t||r.trigger()},onClose:r.on}}export{o as n,i as t};

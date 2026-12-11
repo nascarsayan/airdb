@@ -1,0 +1,1 @@
+import{Q_ as e,ov as t}from"./DQa5PHN2.js";import{m as n}from"./CMnsNUS3.js";e();function r(e=3e3){let r,i=t(!1);async function a(t){r&&clearTimeout(r);try{await t(),i.value=!0,r=setTimeout(()=>{i.value=!1,clearTimeout(r)},e)}catch(e){e?.message&&n.error(e.message)}}return{isCopied:i,performCopy:a}}export{r as t};

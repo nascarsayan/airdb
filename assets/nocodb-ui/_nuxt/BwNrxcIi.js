@@ -1,0 +1,1 @@
+import{Kg as e,Q_ as t,hv as n,l_ as r,ov as i,u_ as a}from"./DQa5PHN2.js";import{g as o}from"./-QJ_4V5g.js";r(),t();function s(){let t=a(o,i());return e(()=>n(t)?.label||n(t)?.title)}export{s as t};

@@ -1,0 +1,15 @@
+airDB — modification notice
+
+This project contains a new Rust backend and bundled NocoDB frontend assets.
+The backend is an independent compatibility implementation and is not the
+original NocoDB Node.js backend.
+
+The embedded frontend was captured from the official nocodb/nocodb:latest
+container serving version 2026.11.0 (frontend build commit
+961890cd8b7ae75c7f42d593304695e1871c0038). Static asset caching, backend API
+responses, Socket.IO telemetry behavior, authentication, metadata, and record
+handling have been modified or replaced to integrate with the Rust backend.
+
+NocoDB and the NocoDB logo are trademarks of their respective owner. This
+notice does not grant additional rights. See LICENSE.md for the upstream
+Sustainable Use License and retained terms.

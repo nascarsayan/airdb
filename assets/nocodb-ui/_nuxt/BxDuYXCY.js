@@ -1,0 +1,1 @@
+import{Cd as e}from"./DQa5PHN2.js";var t={[e[0]]:`hh:mm A`,[e[1]]:`hh:mm:ss A`,[e[2]]:`hh:mm:ss.SSS A`},n={[e[0]]:{12:`max-w-[85px]`,24:`max-w-[65px]`},[e[1]]:{12:`max-w-[100px]`,24:`max-w-[80px]`},[e[2]]:{12:`max-w-[130px]`,24:`max-w-[110px]`}};export{t as n,n as t};
