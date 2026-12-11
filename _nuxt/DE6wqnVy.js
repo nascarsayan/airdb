@@ -1,0 +1,1 @@
+import{Q_ as e,T_ as t,Xg as n,l_ as r,nv as i,qg as a}from"./DQa5PHN2.js";e(),r();var o={class:`nc-icon`,viewBox:`0 0 24 24`,width:`1.2em`,height:`1.2em`};function s(e,r){return t(),n(`svg`,o,[...r[0]||=[a(`path`,{fill:`currentColor`,d:`M8.59 16.58L13.17 12L8.59 7.41L10 6l6 6l-6 6z`},null,-1)]])}var c=i({name:`mdi-chevron-right`,render:s});export{c as t};

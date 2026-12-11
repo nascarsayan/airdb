@@ -1,0 +1,1 @@
+async function e(e,t,n={}){let{interval:r=100,timeout:i}=n;return new Promise((n,a)=>{let o=Date.now(),s=()=>{let c=e();(t?t(c):c)?n(c):i&&Date.now()-o>=i?a(Error(`Timeout waiting for value after ${i}ms`)):setTimeout(s,r)};s()})}export{e as t};

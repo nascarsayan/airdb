@@ -1,0 +1,1 @@
+import"./BvLRQabh.js";var e=``+new URL(`initial-review-in-modal.D38RwB7S.png`,import.meta.url).href;export{e as default};

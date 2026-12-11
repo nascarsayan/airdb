@@ -1,0 +1,1 @@
+import{Gh as e,Jg as t,Q_ as n,T_ as r,hv as i,l_ as a,r_ as o}from"./DQa5PHN2.js";import{Pr as s}from"#entry";a(),n();var c=o({__name:`[typeOrId]`,setup(n){let a=e().currentRoute;return(e,n)=>{let o=s;return r(),t(o,{transition:!1,"page-key":i(a).params.baseTypeOrWorkspaceId},null,8,[`page-key`])}}});export{c as default};

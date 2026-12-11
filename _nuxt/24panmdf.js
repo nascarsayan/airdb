@@ -1,0 +1,1 @@
+var e=()=>{let e=!0;return(t,n)=>{if(e){e=!1;try{t()}finally{e=!0}}else n!==void 0&&n()}};export{e as t};

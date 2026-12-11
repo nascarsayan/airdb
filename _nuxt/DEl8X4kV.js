@@ -1,0 +1,1 @@
+import"./BvLRQabh.js";var e=``+new URL(`sc-wide.CESPpkFr.png`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+import{Jg as e,T_ as t,l_ as n,r_ as r}from"./DQa5PHN2.js";import{n as i}from"#entry";import{t as a}from"./bJcmIo5q.js";n();var o=r({__name:`404`,setup(n){return a({requiresAuth:!1,public:!0}),(n,r)=>{let a=i;return t(),e(a)}}});export{o as default};

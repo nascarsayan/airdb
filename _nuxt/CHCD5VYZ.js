@@ -1,0 +1,1 @@
+import{K_ as e,T_ as t,Xg as n,k_ as r,l_ as i,t_ as a}from"./DQa5PHN2.js";import{t as o}from"./BDNMzG2s.js";import{Nr as s}from"#entry";i();var c={name:`General`};function l(i,o,c,l,u,d){let f=s;return t(),n(`div`,null,[a(f,{name:`default`},{default:e(()=>[r(i.$slots,`sidebar`)]),_:3})])}var u=o(c,[[`render`,l]]);export{u as default};

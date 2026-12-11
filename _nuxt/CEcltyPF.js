@@ -1,0 +1,1 @@
+import{Jg as e,T_ as t,l_ as n,r_ as r}from"./DQa5PHN2.js";import{t as i}from"./bJcmIo5q.js";import{t as a}from"./B0nRiJse.js";n();var o=r({__name:`[...slug]`,setup(n){return i({layout:`empty`}),(n,r)=>{let i=a;return t(),e(i)}}});export{o as default};

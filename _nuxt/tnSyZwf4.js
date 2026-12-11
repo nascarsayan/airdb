@@ -1,0 +1,1 @@
+import{fg as e}from"./DQa5PHN2.js";var t=()=>{let{$state:t}=e();return{withLoading:e=>async n=>{n?.shouldShowLoading!==!1&&(t.isLoading.value=!0);try{await e(n)}finally{n?.shouldShowLoading!==!1&&(t.isLoading.value=!1)}}}};export{t};

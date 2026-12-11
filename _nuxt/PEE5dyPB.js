@@ -1,0 +1,1 @@
+import{Jg as e,T_ as t,l_ as n,r_ as r}from"./DQa5PHN2.js";import{t as i}from"./tYamjL_7.js";import{t as a}from"./bJcmIo5q.js";n();var o=r({__name:`[mode]`,setup(n){return a({hideHeader:!0,key:`interface-editor`,pageTransition:!1,validate:e=>[`edit`,`preview`].includes(e.params.mode)}),(n,r)=>{let a=i;return t(),e(a)}}});export{o as default};

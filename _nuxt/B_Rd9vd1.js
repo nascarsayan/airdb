@@ -1,0 +1,1 @@
+import{T_ as e,Xg as t,l_ as n}from"./DQa5PHN2.js";import{t as r}from"./BDNMzG2s.js";n();var i={},a={class:`hidden`};function o(n,r){return e(),t(`span`,a)}var s=Object.assign(r(i,[[`render`,o]]),{__name:`NcSpanHidden`});export{s as t};

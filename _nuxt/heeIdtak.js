@@ -1,0 +1,1 @@
+import{Gh as e,Jg as t,T_ as n,Wh as r,l_ as i,r_ as a}from"./DQa5PHN2.js";import{t as o}from"./B_Rd9vd1.js";i();var s=a({__name:`index`,setup(i){let a=r();return e().replace({name:`index-typeOrId-baseId-index`,params:{typeOrId:a.params.typeOrId,baseId:a.params.baseId}}),(e,r)=>{let i=o;return n(),t(i)}}});export{s as default};

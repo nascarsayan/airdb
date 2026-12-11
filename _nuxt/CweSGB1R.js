@@ -1,0 +1,1 @@
+import{Kf as e,Kg as t,l_ as n}from"./DQa5PHN2.js";import{t as r}from"./CXd3VF6g.js";import{t as i}from"./I7fOkJbU.js";n();var a=`week_start`,o=()=>{let{user:n}=r(),o=t(()=>e(n.value?.meta)?.[a]===`sunday`?`sunday`:`monday`);return{weekStart:o,isMondayFirst:t(()=>o.value===`monday`),setWeekStart:e=>i().updateUserMeta({[a]:e})}};export{o as t};

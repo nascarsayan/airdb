@@ -1,0 +1,1 @@
+import"./BvLRQabh.js";var e=``+new URL(`invite-team.CA436xx6.png`,import.meta.url).href;export{e as t};

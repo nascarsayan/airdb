@@ -1,0 +1,1 @@
+import{Gh as e,Wh as t,l_ as n,r_ as r}from"./DQa5PHN2.js";n();var i=r({__name:`[baseId]`,setup(n){let r=t(),i=e(),{type:a,name:o,view:s}=r.query;return a&&o?i.replace(`/base/${r.params.sourceId}/${a}/${o}${s?`/${s}`:``}`):i.replace(`/base/${r.params.sourceId}`),()=>{}}});export{i as default};

@@ -1,0 +1,1 @@
+import{Kg as e,l_ as t}from"./DQa5PHN2.js";import{s as n}from"./C7IwfICA.js";import{s as r}from"./By5wzu-D.js";import{n as i}from"./BaxbmBDJ.js";t();var a=n(()=>{let{locale:t}=i();return{isRtl:e(()=>r(t.value))}});export{a as t};

@@ -1,0 +1,1 @@
+var e=globalThis.requestIdleCallback||(e=>{let t=Date.now(),n={didTimeout:!1,timeRemaining:()=>Math.max(0,50-(Date.now()-t))};return setTimeout(()=>{e(n)},1)}),t=globalThis.cancelIdleCallback||(e=>{clearTimeout(e)});export{e as n,t};

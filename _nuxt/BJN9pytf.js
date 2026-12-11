@@ -1,0 +1,1 @@
+import{Q_ as e,S_ as t,l_ as n,ov as r}from"./DQa5PHN2.js";import{t as i}from"./CXd3VF6g.js";import{s as a}from"./C7IwfICA.js";import{t as o}from"./CoIkwUGB.js";e(),n();var s=a(()=>{let{appInfo:e}=i(),n=r(null),a=async()=>(n.value||=await o(e.value.stripePublishableKey),n.value);return t(()=>{e.value.stripePublishableKey&&a()}),{loadStripe:a}});export{s as t};

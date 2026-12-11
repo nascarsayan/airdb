@@ -1,0 +1,1 @@
+import{Jg as e,T_ as t,l_ as n,r_ as r}from"./DQa5PHN2.js";import{t as i}from"./bJcmIo5q.js";import{t as a}from"./D9snQEvo.js";n();var o=r({__name:`index`,setup(n){return i({hasSidebar:!1,key:`interface-runtime`,pageTransition:!1}),(n,r)=>{let i=a;return t(),e(i)}}});export{o as default};

@@ -1,0 +1,1 @@
+import{cu as e}from"./CXd3VF6g.js";var t=(t=!1)=>e()?`⌥`:t?`Alt`:`ALT`,n=(t=!1)=>e()?`⌘`:t?`Ctrl`:`CTRL`;export{n,t};
