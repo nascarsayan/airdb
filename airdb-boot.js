@@ -1,8 +1,17 @@
-/* AirDB WASM Bootstrap + Demo Sign-In Auto-Prefill */
+/* AirDB WASM Bootstrap + Demo Sign-In Auto-Prefill + Reset/Clear Control */
 (function () {
   var BASE_PATH = "/airdb";
   var DEMO_EMAIL = "admin@example.com";
   var DEMO_PASS = "admin123";
+
+  // Avoid prompting for persistent storage quota since the WASM demo runs in-memory
+  try {
+    if (navigator.storage && typeof navigator.storage.persist === "function") {
+      navigator.storage.persist = function () {
+        return Promise.resolve(false);
+      };
+    }
+  } catch (_) {}
 
   function showSplash() {
     if (document.getElementById("airdb-wasm-splash")) return;
@@ -93,5 +102,55 @@
     observer.observe(document.documentElement, { childList: true, subtree: true });
     setTimeout(tryPrefillSignin, 250);
     setTimeout(tryPrefillSignin, 800);
+
+    // Subtle floating button to wipe all browser state (SW, caches, storage) & reset demo
+    if (!document.getElementById("airdb-reset-btn")) {
+      var btn = document.createElement("button");
+      btn.id = "airdb-reset-btn";
+      btn.type = "button";
+      btn.title = "Unregister Service Worker and clear all local browser demo state";
+      btn.textContent = "Clear Demo Data";
+      btn.style.cssText =
+        "position:fixed;right:14px;bottom:10px;z-index:9999;padding:5px 10px;border-radius:6px;border:1px solid #cbd5e1;background:rgba(255,255,255,0.92);color:#475569;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;font-size:11px;font-weight:500;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,0.08);backdrop-filter:blur(4px);";
+      btn.addEventListener("mouseenter", function () {
+        btn.style.borderColor = "#f43f5e";
+        btn.style.color = "#e11d48";
+      });
+      btn.addEventListener("mouseleave", function () {
+        btn.style.borderColor = "#cbd5e1";
+        btn.style.color = "#475569";
+      });
+      btn.addEventListener("click", async function () {
+        btn.disabled = true;
+        btn.textContent = "Clearing...";
+        try {
+          localStorage.clear();
+          sessionStorage.clear();
+          if ("caches" in window) {
+            var keys = await caches.keys();
+            await Promise.all(keys.map(function (k) { return caches.delete(k); }));
+          }
+          if ("indexedDB" in window && indexedDB.databases) {
+            var dbs = await indexedDB.databases();
+            await Promise.all(
+              dbs.map(function (db) {
+                return db.name ? new Promise(function (res) {
+                  var req = indexedDB.deleteDatabase(db.name);
+                  req.onsuccess = req.onerror = req.onblocked = res;
+                }) : Promise.resolve();
+              })
+            );
+          }
+          if ("serviceWorker" in navigator) {
+            var regs = await navigator.serviceWorker.getRegistrations();
+            await Promise.all(regs.map(function (r) { return r.unregister(); }));
+          }
+        } catch (e) {
+          console.warn("AirDB cleanup warning:", e);
+        }
+        window.location.href = BASE_PATH + "/";
+      });
+      document.body.appendChild(btn);
+    }
   });
 })();
