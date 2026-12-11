@@ -1,25 +1,22 @@
 # AirDB
 
-A single-binary Rust + SQLite implementation of NocoDB — runs natively as a standalone executable (like PocketBase) **or 100% inside the browser via WebAssembly + Service Worker** with zero backend server.
+A single-binary Rust + SQLite implementation of NocoDB — runs natively as a standalone executable (like PocketBase) or directly in the browser via WebAssembly.
 
-## Live In-Browser WASM Demo
+## Live Demo
 
-**Try AirDB right in your browser (GitHub Pages):** https://nascarsayan.github.io/airdb/
+**Open AirDB in your browser:** https://nascarsayan.github.io/airdb/
 
-[![AirDB Live WASM Demo](docs/demo.gif)](https://nascarsayan.github.io/airdb/)
+[![AirDB Live Demo](docs/demo.gif)](https://nascarsayan.github.io/airdb/)
 
-> [Download / Watch 1280×720 HD MP4](docs/demo.mp4) — recorded directly from https://nascarsayan.github.io/airdb/ (zero backend server, running SQLite + Rust in WASM).
-
-- **Instant Guest Access:** Automatically signs in inside the browser WASM engine — no login form or password required (if you manually sign out, demo credentials are `admin@example.com` / `admin123`).
+- **Instant Guest Access:** Signs in automatically — no login form or password required (if you manually sign out, demo credentials are `admin@example.com` / `admin123`).
 - **Pre-loaded Dataset:** *Enterprise Operations Hub* — 11 interconnected tables (`Departments`, `Employees`, `Clients`, `Contracts`, `Projects`, `Project_Assignments`, `Tasks`, `Products`, `Invoices`, `Invoice_Line_Items`, `Support_Tickets`), 21 entity relationships (1:M, M:1, M:M, self-referential manager & task dependency graphs), 16 live Lookups & Rollups, and 207 records.
-- Everything runs locally inside your browser tab via `airdb_bg.wasm` (Rust + Axum + SQLite WASM) intercepted by a Service Worker.
 
 ## Features
 
-- **Single Native Binary:** Embedded web UI (`rust-embed`) + bundled SQLite (`rusqlite`) + Axum HTTP API — zero Node, Docker, or external database required.
+- **Single Native Binary:** Embedded web UI (`rust-embed`) + bundled SQLite (`rusqlite`) + Axum HTTP API — no Node, Docker, or external database required.
 - **Full Relational Support:** `LinkToAnotherRecord` (`hm`, `bt`, `mm`, self-links), `Lookup`, `Rollup` (`count`, `countDistinct`, `sum`, `avg`, `min`, `max`), `SingleSelect`, `MultiSelect`, `Currency`, `Percent`, `Rating`, `Checkbox`, `Date`, `DateTime`, `Email`, `URL`.
 - **Interactive Grid & Cross-Table Navigation:** Inline cell editing, fullscreen/expand-record modal, cross-table linked record inspection, link pickers, record creation/deletion, and live "All fields" search with match highlighting.
-- **Browser WASM Target:** Compiles the exact same Rust backend to `wasm32-unknown-unknown` using `sqlite-wasm-rs` + `wasm-bindgen` for zero-server static hosting.
+- **Browser WASM Target:** Compiles the same Rust backend to `wasm32-unknown-unknown` using `sqlite-wasm-rs` + `wasm-bindgen` for static hosting on GitHub Pages.
 
 ## Run Natively
 
